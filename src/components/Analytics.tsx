@@ -12,6 +12,22 @@ function AnalyticsContent() {
   useEffect(() => {
     const url = pathname + searchParams.toString();
     pageview(url);
+    
+    // Monitor site access
+    const monitorAccess = async () => {
+      try {
+        await fetch('/api/monitor', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+        });
+      } catch (error) {
+        console.error('Erro ao monitorar acesso:', error);
+      }
+    };
+
+    monitorAccess();
   }, [pathname, searchParams]);
 
   return null;

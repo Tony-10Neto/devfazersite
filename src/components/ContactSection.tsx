@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { sendLeadNotification, sendWelcomeEmail } from '../lib/site-monitor';
 
 export default function ContactSection() {
   const { t } = useLanguage();
@@ -14,12 +15,28 @@ export default function ContactSection() {
     message: ''
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Aqui você pode integrar com seu sistema de captação de leads
-    console.log('Lead capturado:', formData);
-    alert('Obrigado! Entraremos em contato em breve.');
-    setFormData({ name: '', email: '', phone: '', company: '', service: '', message: '' });
+    
+    try {
+      // Send lead notification
+      await sendLeadNotification({
+        ...formData,
+        source: 'Contact Section - Orçamento'
+      });
+
+      // Send welcome email
+      await sendWelcomeEmail({
+        ...formData,
+        source: 'Contact Section - Orçamento'
+      });
+
+      alert('Obrigado! Entraremos em contato em breve.');
+      setFormData({ name: '', email: '', phone: '', company: '', service: '', message: '' });
+    } catch (error) {
+      console.error('Erro ao enviar formulário:', error);
+      alert('Erro ao enviar formulário. Tente novamente.');
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -53,7 +70,7 @@ export default function ContactSection() {
                   </svg>
                   <div>
                     <p className="font-semibold">{t('contact.info.email')}</p>
-                    <p className="text-sm opacity-90">contato@devfazer.com</p>
+                    <p className="text-sm opacity-90">contato@devfazer.com.br</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-3">

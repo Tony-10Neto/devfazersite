@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
+import { sendLeadNotification, sendWelcomeEmail } from '../lib/site-monitor';
 
 export default function HeroSection() {
   const { t } = useLanguage();
@@ -12,12 +13,28 @@ export default function HeroSection() {
     message: ''
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Aqui você pode integrar com seu sistema de captação de leads
-    console.log('Lead capturado:', formData);
-    alert('Obrigado! Entraremos em contato em breve.');
-    setFormData({ name: '', email: '', company: '', message: '' });
+    
+    try {
+      // Send lead notification
+      await sendLeadNotification({
+        ...formData,
+        source: 'Hero Section - Consultoria Gratuita'
+      });
+
+      // Send welcome email
+      await sendWelcomeEmail({
+        ...formData,
+        source: 'Hero Section - Consultoria Gratuita'
+      });
+
+      alert('Obrigado! Entraremos em contato em breve.');
+      setFormData({ name: '', email: '', company: '', message: '' });
+    } catch (error) {
+      console.error('Erro ao enviar formulário:', error);
+      alert('Erro ao enviar formulário. Tente novamente.');
+    }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
