@@ -6,7 +6,7 @@ type Language = 'pt' | 'en' | 'es';
 
 interface LanguageContextType {
   language: Language;
-  setLanguage: (lang: Language) => void;
+  setLanguage: (language: Language) => void;
   t: (key: string) => string;
 }
 
@@ -14,6 +14,10 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 
 const translations = {
   pt: {
+    // Site info
+    'site.title': 'Dev Fazer - Soluções Tecnológicas Sob Medida',
+    'site.description': 'Transformamos processos empresariais com soluções tecnológicas inovadoras',
+
     // Navigation
     'nav.home': 'Início',
     'nav.services': 'Serviços',
@@ -26,11 +30,11 @@ const translations = {
     'hero.titleHighlight': 'processos',
     'hero.titleEnd': 'com tecnologia',
     'hero.subtitle': 'Soluções sob medida para digitalizar sua empresa com velocidade e tecnologia acessível. Deixe a Dev Fazer fazer a diferença no seu negócio.',
-    'hero.cta.services': 'Conheça Nossos Serviços',
+    'hero.cta.services': 'Nossos Serviços',
     'hero.cta.about': 'Nossa História',
     'hero.features.custom': 'Desenvolvimento Sob Medida',
     'hero.features.ai': 'Integração com IA',
-    'hero.form.title': 'Solicite uma Consultoria Gratuita',
+    'hero.form.title': 'Solicite Consultoria Gratuita',
     'hero.form.subtitle': 'Descubra como podemos transformar seus processos',
     'hero.form.name': 'Nome Completo',
     'hero.form.email': 'E-mail',
@@ -46,7 +50,7 @@ const translations = {
     'services.diagnosis.title': 'Diagnóstico de Processos',
     'services.diagnosis.description': 'Analisamos seus processos atuais e identificamos oportunidades de melhoria e digitalização.',
     'services.opensource.title': 'Soluções Open Source',
-    'services.opensource.description': 'Implementamos e customizamos sistemas como Odoo, ERPNext e outras soluções open source.',
+    'services.opensource.description': 'Implementamos e personalizamos sistemas como Odoo, ERPNext e outras soluções open source.',
     'services.ai.title': 'Integrações com IA',
     'services.ai.description': 'Chatbots, OCR, automações inteligentes e outras soluções com inteligência artificial.',
     'services.custom.title': 'Desenvolvimento Sob Medida',
@@ -76,7 +80,6 @@ const translations = {
     'about.values.client.title': 'Foco no Cliente',
     'about.values.client.description': 'Soluções personalizadas para cada necessidade',
     'about.stats.satisfaction': 'Satisfação do Cliente',
-    'about.stats.response': 'Tempo de Resposta',
     'about.stats.projects': 'Projetos Entregues',
     'about.stats.rating': 'Avaliação Média',
 
@@ -92,7 +95,7 @@ const translations = {
     'contact.hours.saturday': 'Sábado:',
     'contact.hours.sunday': 'Domingo:',
     'contact.hours.weekdaysTime': '9h às 18h',
-    'contact.hours.saturdayTime': '9h às 12h',
+    'contact.hours.saturdayTime': 'Fechado',
     'contact.hours.sundayTime': 'Fechado',
     'contact.social.title': 'Redes Sociais',
     'contact.form.title': 'Solicite um Orçamento',
@@ -177,7 +180,6 @@ const translations = {
     'about.values.client.title': 'Client Focus',
     'about.values.client.description': 'Personalized solutions for each need',
     'about.stats.satisfaction': 'Client Satisfaction',
-    'about.stats.response': 'Response Time',
     'about.stats.projects': 'Delivered Projects',
     'about.stats.rating': 'Average Rating',
 
@@ -193,7 +195,7 @@ const translations = {
     'contact.hours.saturday': 'Saturday:',
     'contact.hours.sunday': 'Sunday:',
     'contact.hours.weekdaysTime': '9am to 6pm',
-    'contact.hours.saturdayTime': '9am to 12pm',
+    'contact.hours.saturdayTime': 'Closed',
     'contact.hours.sundayTime': 'Closed',
     'contact.social.title': 'Social Media',
     'contact.form.title': 'Request a Quote',
@@ -232,12 +234,12 @@ const translations = {
     'hero.cta.about': 'Nuestra Historia',
     'hero.features.custom': 'Desarrollo a Medida',
     'hero.features.ai': 'Integración con IA',
-    'hero.form.title': 'Solicita una Consultoría Gratuita',
+    'hero.form.title': 'Solicita Consultoría Gratuita',
     'hero.form.subtitle': 'Descubre cómo podemos transformar tus procesos',
     'hero.form.name': 'Nombre Completo',
     'hero.form.email': 'Correo Electrónico',
     'hero.form.company': 'Empresa',
-    'hero.form.message': '¿Cómo podemos ayudarte?',
+    'hero.form.message': '¿Cómo podemos ayudar?',
     'hero.form.submit': 'Solicitar Consultoría Gratuita',
     'hero.form.required': 'Campos obligatorios. Tus datos están seguros con nosotros.',
 
@@ -278,7 +280,6 @@ const translations = {
     'about.values.client.title': 'Enfoque en el Cliente',
     'about.values.client.description': 'Soluciones personalizadas para cada necesidad',
     'about.stats.satisfaction': 'Satisfacción del Cliente',
-    'about.stats.response': 'Tiempo de Respuesta',
     'about.stats.projects': 'Proyectos Entregados',
     'about.stats.rating': 'Calificación Promedio',
 
@@ -294,7 +295,7 @@ const translations = {
     'contact.hours.saturday': 'Sábado:',
     'contact.hours.sunday': 'Domingo:',
     'contact.hours.weekdaysTime': '9h a 18h',
-    'contact.hours.saturdayTime': '9h a 12h',
+    'contact.hours.saturdayTime': 'Cerrado',
     'contact.hours.sundayTime': 'Cerrado',
     'contact.social.title': 'Redes Sociales',
     'contact.form.title': 'Solicitar Cotización',
@@ -315,7 +316,7 @@ const translations = {
     'lang.pt': 'Português',
     'lang.en': 'English',
     'lang.es': 'Español',
-  }
+  },
 };
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
@@ -325,8 +326,14 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     return translations[language][key as keyof typeof translations[typeof language]] || key;
   };
 
+  const contextValue: LanguageContextType = {
+    language,
+    setLanguage,
+    t,
+  };
+
   return (
-    <LanguageContext.Provider value={{ language, setLanguage, t }}>
+    <LanguageContext.Provider value={contextValue}>
       {children}
     </LanguageContext.Provider>
   );
