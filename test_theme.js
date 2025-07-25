@@ -1,0 +1,1 @@
+console.log('Theme:', document.documentElement.getAttribute('data-theme')); document.documentElement.setAttribute('data-theme', 'dark'); console.log('Theme after change:', document.documentElement.getAttribute('data-theme'));

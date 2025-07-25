@@ -1,36 +1,144 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dev Fazer - Website
 
-## Getting Started
+Site oficial da Dev Fazer, empresa especializada em soluções tecnológicas sob medida para digitalização de processos empresariais.
 
-First, run the development server:
+## 🚀 Tecnologias
 
+- **Next.js 15** - Framework React com App Router
+- **TypeScript** - Tipagem estática
+- **Tailwind CSS 4** - Framework CSS utilitário
+- **React 19** - Biblioteca JavaScript para interfaces
+
+## 📋 Funcionalidades
+
+### 🎯 Foco em Captação de Leads
+- **Formulários de contato** em múltiplas seções
+- **Call-to-actions** estratégicos
+- **Design conversional** otimizado
+- **Navegação intuitiva** para conversão
+
+### 🎨 Design Moderno e Minimalista
+- **Paleta de cores da marca:**
+  - `#910142` (magenta escuro)
+  - `#210123` (roxo muito escuro)
+  - `#FFFFFF` (branco)
+- **Ícones vetoriais** gratuitos
+- **Layout responsivo** para todos os dispositivos
+- **Animações suaves** e transições
+
+### 📱 Seções do Site
+1. **Hero Section** - Apresentação principal com formulário de captação
+2. **Serviços** - 6 serviços principais com ícones
+3. **Sobre** - História da empresa e valores
+4. **Contato** - Informações e formulário de orçamento
+5. **Footer** - Links e informações da empresa
+
+## 🛠️ Como Executar
+
+### Pré-requisitos
+- Node.js 18+ 
+- npm ou yarn
+
+### Instalação
 ```bash
+# Clone o repositório
+git clone [url-do-repositorio]
+
+# Entre no diretório
+cd devfazer-website
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Scripts Disponíveis
+```bash
+npm run dev      # Servidor de desenvolvimento
+npm run build    # Build para produção
+npm run start    # Servidor de produção
+npm run lint     # Verificação de código
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📦 Estrutura do Projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── globals.css      # Estilos globais
+│   ├── layout.tsx       # Layout principal
+│   └── page.tsx         # Página inicial
+└── components/
+    ├── Logo.tsx         # Componente do logo
+    ├── Navigation.tsx   # Navegação
+    ├── HeroSection.tsx  # Seção hero
+    ├── ServicesSection.tsx # Seção de serviços
+    ├── AboutSection.tsx # Seção sobre
+    ├── ContactSection.tsx # Seção de contato
+    └── Footer.tsx       # Rodapé
+```
 
-## Learn More
+## 🎯 Estratégia de Conversão
 
-To learn more about Next.js, take a look at the following resources:
+### Pontos de Captação de Leads
+1. **Hero Section** - Formulário de consultoria gratuita
+2. **Serviços** - Botão "Solicitar Orçamento"
+3. **Contato** - Formulário completo de orçamento
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Otimizações Implementadas
+- **Formulários simples** e intuitivos
+- **Call-to-actions** destacados
+- **Informações de contato** sempre visíveis
+- **Navegação clara** para conversão
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Deploy
 
-## Deploy on Vercel
+### Vercel (Recomendado)
+```bash
+# Instale o Vercel CLI
+npm i -g vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Deploy
+vercel
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Outras Plataformas
+- **Netlify** - Compatível com Next.js
+- **Railway** - Deploy automático
+- **AWS Amplify** - Integração com GitHub
+
+## 📊 Analytics e Tracking
+
+Para implementar analytics e tracking de leads:
+
+1. **Google Analytics 4**
+2. **Google Tag Manager**
+3. **Facebook Pixel**
+4. **LinkedIn Insight Tag**
+
+## 🔧 Personalizações
+
+### Cores da Marca
+As cores estão definidas em `src/app/globals.css`:
+```css
+--primary: #910142;
+--primary-dark: #210123;
+--accent: #ffffff;
+```
+
+### Conteúdo
+- Edite os componentes em `src/components/`
+- Atualize textos e informações de contato
+- Adicione suas próprias imagens em `public/`
+
+## 📞 Suporte
+
+Para dúvidas ou suporte técnico:
+- **E-mail:** contato@devfazer.com
+- **Telefone:** (11) 99999-9999
+
+---
+
+© 2025 Dev Fazer. Todos os direitos reservados.
