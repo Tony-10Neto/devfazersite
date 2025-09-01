@@ -81,7 +81,7 @@ export default function ServicesSection() {
               key={index}
               className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all duration-300 group"
             >
-              <div className="text-[#910142] mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-[#6b21a8] mb-6 group-hover:scale-110 transition-transform duration-300">
                 {service.icon}
               </div>
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">
@@ -97,7 +97,7 @@ export default function ServicesSection() {
         <div className="text-center mt-12">
           <a
             href="#contact"
-            className="inline-flex items-center bg-[#910142] text-white px-8 py-4 rounded-lg hover:bg-[#210123] transition-colors duration-200 font-semibold text-lg"
+            className="inline-flex items-center bg-[#6b21a8] text-white px-8 py-4 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-semibold text-lg"
           >
             {t('services.cta')}
             <svg className="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

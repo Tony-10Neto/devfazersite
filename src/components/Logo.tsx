@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 interface LogoProps {
   className?: string;
@@ -7,19 +8,21 @@ interface LogoProps {
 
 export default function Logo({ className = '', size = 'md' }: LogoProps) {
   const sizeClasses = {
-    sm: 'text-lg',
-    md: 'text-2xl',
-    lg: 'text-4xl'
+    sm: 'h-8 w-auto',
+    md: 'h-10 w-auto',
+    lg: 'h-16 w-auto'
   };
 
   return (
     <div className={`flex items-center gap-2 ${className}`}>
-      <div className={`${sizeClasses[size]} font-bold flex items-center`}>
-        <div className="bg-[#210123] text-white px-3 py-1 rounded-lg">
-          Dev
-        </div>
-        <span className="text-[#910142] ml-2">Fazer</span>
-      </div>
+      <Image
+        src="/images/devfazer-logo.png"
+        alt="Dev Fazer"
+        width={size === 'sm' ? 32 : size === 'md' ? 40 : 64}
+        height={size === 'sm' ? 32 : size === 'md' ? 40 : 64}
+        className={sizeClasses[size]}
+        priority
+      />
     </div>
   );
 } 

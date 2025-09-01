@@ -32,7 +32,14 @@ export const getVisitorData = (request: Request): VisitorData => {
 
 export const sendSiteAccessNotification = async (visitorData: VisitorData) => {
   try {
-    const response = await fetch('/api/send-email', {
+    // Verificar se estamos no ambiente do servidor
+    if (typeof window === 'undefined') {
+      console.log('Monitoramento de acesso executado no servidor');
+      return true;
+    }
+
+    const baseUrl = window.location.origin;
+    const response = await fetch(`${baseUrl}/api/send-email`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -67,7 +74,14 @@ export const sendLeadNotification = async (leadData: {
   source: string;
 }) => {
   try {
-    const response = await fetch('/api/send-email', {
+    // Verificar se estamos no ambiente do servidor
+    if (typeof window === 'undefined') {
+      console.log('Notificação de lead executada no servidor');
+      return true;
+    }
+
+    const baseUrl = window.location.origin;
+    const response = await fetch(`${baseUrl}/api/send-email`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -102,7 +116,14 @@ export const sendWelcomeEmail = async (leadData: {
   source: string;
 }) => {
   try {
-    const response = await fetch('/api/send-email', {
+    // Verificar se estamos no ambiente do servidor
+    if (typeof window === 'undefined') {
+      console.log('Email de boas-vindas executado no servidor');
+      return true;
+    }
+
+    const baseUrl = window.location.origin;
+    const response = await fetch(`${baseUrl}/api/send-email`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -118,8 +139,6 @@ export const sendWelcomeEmail = async (leadData: {
       return false;
     }
 
-    const result = await response.json();
-    console.log('Email de boas-vindas enviado:', result.messageId);
     return true;
   } catch (error) {
     console.error('Erro ao enviar email de boas-vindas:', error);

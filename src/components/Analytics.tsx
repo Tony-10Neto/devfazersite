@@ -10,13 +10,19 @@ function AnalyticsContent() {
   const searchParams = useSearchParams();
 
   useEffect(() => {
+    // Verificar se estamos no ambiente do cliente
+    if (typeof window === 'undefined') {
+      return;
+    }
+
     const url = pathname + searchParams.toString();
     pageview(url);
     
     // Monitor site access
     const monitorAccess = async () => {
       try {
-        await fetch('/api/monitor', {
+        const baseUrl = window.location.origin;
+        await fetch(`${baseUrl}/api/monitor`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',

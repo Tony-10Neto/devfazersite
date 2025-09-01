@@ -1,10 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Enable experimental features for better performance
-  experimental: {
-    optimizePackageImports: ['@next/font'],
-  },
-
   // Image optimization
   images: {
     formats: ['image/webp', 'image/avif'],
@@ -62,7 +57,9 @@ const nextConfig = {
     ];
   },
 
-  // Redirects for SEO
+
+
+  // Redirects for clean URLs
   async redirects() {
     return [
       {
@@ -75,23 +72,20 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
-    ];
-  },
-
-  // Rewrites for clean URLs
-  async rewrites() {
-    return [
       {
         source: '/servicos',
         destination: '/#services',
+        permanent: false,
       },
       {
         source: '/sobre',
         destination: '/#about',
+        permanent: false,
       },
       {
         source: '/contato',
         destination: '/#contact',
+        permanent: false,
       },
     ];
   },

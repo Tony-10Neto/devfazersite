@@ -16,9 +16,6 @@ export default function AboutSection() {
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
             {t('about.subtitle')}
           </p>
-          <p className="text-lg font-semibold text-[#910142] mt-2">
-            {t('about.founders')}
-          </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -60,7 +57,7 @@ export default function AboutSection() {
               </h3>
               <div className="space-y-6">
                 <div>
-                  <h4 className="text-lg font-semibold text-[#910142] mb-2">
+                  <h4 className="text-lg font-semibold text-[#6b21a8] mb-2">
                     {t('about.values.innovation.title')}
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
@@ -68,7 +65,7 @@ export default function AboutSection() {
                   </p>
                 </div>
                 <div>
-                  <h4 className="text-lg font-semibold text-[#910142] mb-2">
+                  <h4 className="text-lg font-semibold text-[#6b21a8] mb-2">
                     {t('about.values.agility.title')}
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
@@ -76,7 +73,7 @@ export default function AboutSection() {
                   </p>
                 </div>
                 <div>
-                  <h4 className="text-lg font-semibold text-[#910142] mb-2">
+                  <h4 className="text-lg font-semibold text-[#6b21a8] mb-2">
                     {t('about.values.value.title')}
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
@@ -84,10 +81,10 @@ export default function AboutSection() {
                   </p>
                 </div>
                 <div>
-                  <h4 className="text-lg font-semibold text-[#910142] mb-2">
+                  <h4 className="text-lg font-semibold text-[#6b21a8] mb-2">
                     {t('about.values.client.title')}
                   </h4>
-                  <p className="text-gray-600 dark:text-gray-300">
+                  <p className="text-gray-300">
                     {t('about.values.client.description')}
                   </p>
                 </div>
@@ -100,15 +97,16 @@ export default function AboutSection() {
               </h3>
               <div className="grid grid-cols-3 gap-6">
                 <div className="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-600 text-center">
-                  <div className="text-3xl font-bold text-[#910142] mb-2">100%</div>
-                  <div className="text-sm text-gray-600 dark:text-gray-300">{t('about.stats.satisfaction')}</div>
+                  <div className="text-3xl font-bold text-[#6b21a8] mb-2">3</div>
+                  <div className="text-sm text-gray-600 dark:text-gray-300">Clientes Ativos</div>
+                  <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">1 da Europa</div>
                 </div>
                 <div className="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-600 text-center">
-                  <div className="text-3xl font-bold text-[#910142] mb-2">+50</div>
-                  <div className="text-sm text-gray-600 dark:text-gray-300">{t('about.stats.projects')}</div>
+                  <div className="text-3xl font-bold text-[#6b21a8] mb-2">+600</div>
+                  <div className="text-sm text-gray-600 dark:text-gray-300">Alunos na Udemy</div>
                 </div>
                 <div className="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-sm border border-gray-100 dark:border-gray-600 text-center">
-                  <div className="text-3xl font-bold text-[#910142] mb-2">5★</div>
+                  <div className="text-3xl font-bold text-[#6b21a8] mb-2">4.6★</div>
                   <div className="text-sm text-gray-600 dark:text-gray-300">{t('about.stats.rating')}</div>
                 </div>
               </div>

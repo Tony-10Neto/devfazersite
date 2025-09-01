@@ -19,9 +19,11 @@ Site oficial da Dev Fazer, empresa especializada em soluções tecnológicas sob
 
 ### 🎨 Design Moderno e Minimalista
 - **Paleta de cores da marca:**
-  - `#910142` (magenta escuro)
-  - `#210123` (roxo muito escuro)
+  - `#6b21a8` (roxo profundo)
+  - `#4c1d95` (roxo escuro)
+  - `#a855f7` (roxo claro)
   - `#FFFFFF` (branco)
+- **Logo personalizada** da marca
 - **Ícones vetoriais** gratuitos
 - **Layout responsivo** para todos os dispositivos
 - **Animações suaves** e transições
@@ -123,8 +125,9 @@ Para implementar analytics e tracking de leads:
 ### Cores da Marca
 As cores estão definidas em `src/app/globals.css`:
 ```css
---primary: #910142;
---primary-dark: #210123;
+--primary: #6b21a8;
+--primary-dark: #4c1d95;
+--primary-light: #a855f7;
 --accent: #ffffff;
 ```
 

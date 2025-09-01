@@ -50,7 +50,7 @@ const translations = {
     'services.diagnosis.title': 'Diagnóstico de Processos',
     'services.diagnosis.description': 'Analisamos seus processos atuais e identificamos oportunidades de melhoria e digitalização.',
     'services.opensource.title': 'Soluções Open Source',
-    'services.opensource.description': 'Implementamos e personalizamos sistemas como Odoo, ERPNext e outras soluções open source.',
+    'services.opensource.description': 'Implementamos e personalizamos sistemas como Odoo e outras soluções open source.',
     'services.ai.title': 'Integrações com IA',
     'services.ai.description': 'Chatbots, OCR, automações inteligentes e outras soluções com inteligência artificial.',
     'services.custom.title': 'Desenvolvimento Sob Medida',
@@ -62,8 +62,7 @@ const translations = {
 
     // About Section
     'about.title': 'Nossa História',
-    'about.subtitle': 'A DevFazer nasceu em 2025, fundada por dois desenvolvedores apaixonados por tecnologia:',
-    'about.founders': 'Daniel Nery e Luan Petruitis',
+    'about.subtitle': 'A DevFazer nasceu em 2025, fruto da nossa inquietação e da grande demanda de freelances. Decidimos internalizar nossos talentos para atender a diversas empresas e ajudá-las em suas transformações digitais.',
     'about.name.title': 'O Significado do Nosso Nome',
     'about.name.description': 'O nome "DevFazer" carrega um significado especial - é um trocadilho criativo que combina "Dev" (desenvolvedor) com "Fazer", formando "Deve Fazer". Esta escolha reflete nosso compromisso fundamental: entregar valor real aos nossos clientes.',
     'about.motivation.title': 'Nossa Motivação',
@@ -150,7 +149,7 @@ const translations = {
     'services.diagnosis.title': 'Process Diagnosis',
     'services.diagnosis.description': 'We analyze your current processes and identify improvement and digitization opportunities.',
     'services.opensource.title': 'Open Source Solutions',
-    'services.opensource.description': 'We implement and customize systems like Odoo, ERPNext and other open source solutions.',
+    'services.opensource.description': 'We implement and customize systems like Odoo and other open source solutions.',
     'services.ai.title': 'AI Integrations',
     'services.ai.description': 'Chatbots, OCR, intelligent automations and other solutions with artificial intelligence.',
     'services.custom.title': 'Custom Development',
@@ -162,8 +161,7 @@ const translations = {
 
     // About Section
     'about.title': 'Our Story',
-    'about.subtitle': 'DevFazer was born in 2025, founded by two developers passionate about technology:',
-    'about.founders': 'Daniel Nery and Luan Petruitis',
+    'about.subtitle': 'DevFazer was born in 2025, as a result of our restlessness and the high demand for freelancers. We decided to internalize our talents to serve various companies and help them in their digital transformations.',
     'about.name.title': 'The Meaning of Our Name',
     'about.name.description': 'The name "DevFazer" carries a special meaning - it\'s a creative pun that combines "Dev" (developer) with "Fazer", forming "Must Do". This choice reflects our fundamental commitment: to deliver real value to our clients.',
     'about.motivation.title': 'Our Motivation',
@@ -250,7 +248,7 @@ const translations = {
     'services.diagnosis.title': 'Diagnóstico de Procesos',
     'services.diagnosis.description': 'Analizamos tus procesos actuales e identificamos oportunidades de mejora y digitalización.',
     'services.opensource.title': 'Soluciones Open Source',
-    'services.opensource.description': 'Implementamos y personalizamos sistemas como Odoo, ERPNext y otras soluciones open source.',
+    'services.opensource.description': 'Implementamos y personalizamos sistemas como Odoo y otras soluciones open source.',
     'services.ai.title': 'Integraciones con IA',
     'services.ai.description': 'Chatbots, OCR, automatizaciones inteligentes y otras soluciones con inteligencia artificial.',
     'services.custom.title': 'Desarrollo a Medida',
@@ -262,8 +260,7 @@ const translations = {
 
     // About Section
     'about.title': 'Nuestra Historia',
-    'about.subtitle': 'DevFazer nació en 2025, fundada por dos desarrolladores apasionados por la tecnología:',
-    'about.founders': 'Daniel Nery y Luan Petruitis',
+    'about.subtitle': 'DevFazer nació en 2025, como resultado de nuestra inquietud y la alta demanda de freelancers. Decidimos internalizar nuestros talentos para servir a diversas empresas y ayudarlas en sus transformaciones digitales.',
     'about.name.title': 'El Significado de Nuestro Nombre',
     'about.name.description': 'El nombre "DevFazer" lleva un significado especial - es un juego de palabras creativo que combina "Dev" (desarrollador) con "Fazer", formando "Debe Hacer". Esta elección refleja nuestro compromiso fundamental: entregar valor real a nuestros clientes.',
     'about.motivation.title': 'Nuestra Motivación',

@@ -1,17 +1,25 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getVisitorData, sendSiteAccessNotification } from '../../../lib/site-monitor';
+import { getVisitorData } from '../../../lib/site-monitor';
 
 export async function POST(request: NextRequest) {
   try {
     const visitorData = getVisitorData(request);
     
-    // Send notification email
-    await sendSiteAccessNotification(visitorData);
+    // Log the access for monitoring purposes
+    console.log('Acesso ao site:', {
+      page: visitorData.page,
+      ip: visitorData.ip,
+      timestamp: visitorData.timestamp,
+      userAgent: visitorData.userAgent?.substring(0, 100) // Truncate for security
+    });
     
     return NextResponse.json({
       success: true,
       message: 'Acesso monitorado com sucesso',
-      data: visitorData
+      data: {
+        page: visitorData.page,
+        timestamp: visitorData.timestamp
+      }
     });
     
   } catch (error) {

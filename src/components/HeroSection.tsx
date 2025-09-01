@@ -57,7 +57,7 @@ export default function HeroSection() {
             <header className="space-y-4">
               <h1 className="text-4xl md:text-6xl font-bold text-gray-900 dark:text-white leading-tight">
                 {t('hero.title')}{' '}
-                <span className="text-[#910142]">{t('hero.titleHighlight')}</span>{' '}
+                <span className="text-[#6b21a8]">{t('hero.titleHighlight')}</span>{' '}
                 {t('hero.titleEnd')}
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
@@ -68,14 +68,14 @@ export default function HeroSection() {
             <nav className="flex flex-col sm:flex-row gap-4" aria-label="Navegação principal">
               <a
                 href="#services"
-                className="bg-[#910142] text-white px-8 py-4 rounded-lg hover:bg-[#210123] transition-colors duration-200 font-semibold text-center"
+                className="bg-[#6b21a8] text-white px-8 py-4 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-semibold text-center"
                 aria-label="Ver nossos serviços"
               >
                 {t('hero.cta.services')}
               </a>
               <a
                 href="#about"
-                className="border-2 border-[#910142] text-[#910142] dark:text-[#910142] px-8 py-4 rounded-lg hover:bg-[#910142] hover:text-white transition-colors duration-200 font-semibold text-center"
+                className="border-2 border-[#6b21a8] text-[#6b21a8] dark:text-[#6b21a8] px-8 py-4 rounded-lg hover:bg-[#6b21a8] hover:text-white transition-colors duration-200 font-semibold text-center"
                 aria-label="Saiba mais sobre nós"
               >
                 {t('hero.cta.about')}
@@ -84,11 +84,11 @@ export default function HeroSection() {
 
             <aside className="flex items-center space-x-8 text-sm text-gray-500 dark:text-gray-400" aria-label="Diferenciais">
               <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-[#910142] rounded-full" aria-hidden="true"></div>
+                <div className="w-2 h-2 bg-[#6b21a8] rounded-full" aria-hidden="true"></div>
                 <span>{t('hero.features.custom')}</span>
               </div>
               <div className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-[#910142] rounded-full" aria-hidden="true"></div>
+                <div className="w-2 h-2 bg-[#6b21a8] rounded-full" aria-hidden="true"></div>
                 <span>{t('hero.features.ai')}</span>
               </div>
             </aside>
@@ -118,7 +118,7 @@ export default function HeroSection() {
                   onChange={handleChange}
                   required
                   aria-required="true"
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#910142] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                   placeholder={t('hero.form.name')}
                 />
               </div>
@@ -135,7 +135,7 @@ export default function HeroSection() {
                   onChange={handleChange}
                   required
                   aria-required="true"
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#910142] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                   placeholder={t('hero.form.email')}
                 />
               </div>
@@ -150,7 +150,7 @@ export default function HeroSection() {
                   name="company"
                   value={formData.company}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#910142] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                   placeholder={t('hero.form.company')}
                 />
               </div>
@@ -165,14 +165,14 @@ export default function HeroSection() {
                   value={formData.message}
                   onChange={handleChange}
                   rows={3}
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#910142] focus:border-transparent transition-colors resize-none bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors resize-none bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                   placeholder={t('hero.form.message')}
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full bg-[#910142] text-white py-4 rounded-lg hover:bg-[#210123] transition-colors duration-200 font-semibold text-lg"
+                className="w-full bg-[#6b21a8] text-white py-4 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-semibold text-lg"
                 aria-label="Enviar formulário"
               >
                 {t('hero.form.submit')}

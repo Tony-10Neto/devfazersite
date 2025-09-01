@@ -28,7 +28,7 @@ export default function Navigation() {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-gray-700 dark:text-gray-300 hover:text-[#910142] dark:hover:text-[#910142] transition-colors duration-200 font-medium"
+                className="text-gray-700 dark:text-gray-300 hover:text-[#6b21a8] dark:hover:text-[#6b21a8] transition-colors duration-200 font-medium"
               >
                 {item.name}
               </a>
@@ -36,7 +36,7 @@ export default function Navigation() {
             <LanguageThemeSelector />
             <a
               href="#contact"
-              className="bg-[#910142] text-white px-6 py-2 rounded-lg hover:bg-[#210123] transition-colors duration-200 font-medium"
+              className="bg-[#6b21a8] text-white px-6 py-2 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-medium"
             >
               {t('nav.contactUs')}
             </a>
@@ -47,7 +47,7 @@ export default function Navigation() {
             <LanguageThemeSelector />
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-gray-700 dark:text-gray-300 hover:text-[#910142] dark:hover:text-[#910142] focus:outline-none"
+                              className="text-gray-700 dark:text-gray-300 hover:text-[#6b21a8] dark:hover:text-[#6b21a8] focus:outline-none"
             >
               <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 {isMenuOpen ? (
@@ -68,7 +68,7 @@ export default function Navigation() {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 dark:text-gray-300 hover:text-[#910142] dark:hover:text-[#910142] block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
+                  className="text-gray-700 dark:text-gray-300 hover:text-[#6b21a8] dark:hover:text-[#6b21a8] block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
@@ -76,7 +76,7 @@ export default function Navigation() {
               ))}
               <a
                 href="#contact"
-                className="bg-[#910142] text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-[#210123] transition-colors duration-200"
+                className="bg-[#6b21a8] text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-[#4c1d95] transition-colors duration-200"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {t('nav.contactUs')}

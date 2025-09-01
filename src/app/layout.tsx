@@ -107,8 +107,8 @@ export const metadata: Metadata = {
   category: "technology",
   classification: "business",
   other: {
-    "theme-color": "#910142",
-    "msapplication-TileColor": "#910142",
+            "theme-color": "#6b21a8",
+        "msapplication-TileColor": "#6b21a8",
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "default",
     "apple-mobile-web-app-title": "Dev Fazer",
@@ -130,7 +130,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
-        <meta name="theme-color" content="#910142" />
+        <meta name="theme-color" content="#6b21a8" />
         <meta name="color-scheme" content="light dark" />
         <meta name="supported-color-schemes" content="light dark" />
         
