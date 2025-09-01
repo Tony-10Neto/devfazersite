@@ -205,7 +205,7 @@ export const createWelcomeEmail = (data: EmailData): EmailConfig => {
           
           <p><strong>Contato:</strong><br>
           Email: contato@devfazer.com.br<br>
-          Telefone: (11) 99999-9999</p>
+          Telefone: +55 11 97630-9769</p>
           
           <p>Agradecemos sua confiança!</p>
           
@@ -248,7 +248,7 @@ Sábado e Domingo: Fechado
 
 Contato:
 Email: contato@devfazer.com.br
-Telefone: (11) 99999-9999
+Telefone: +55 11 97630-9769
 
 Agradecemos sua confiança!
 

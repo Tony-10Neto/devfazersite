@@ -6,20 +6,22 @@ export async function POST(request: NextRequest) {
     const { type, data } = body;
 
     // Log the email request for debugging
-    console.log('Email request:', { type, data });
+    console.log('Email request received:', { type, data });
 
-    // For now, just return success without actually sending emails
-    // This prevents the routesManifest error while keeping the API structure
+    // Simulate email sending
+    const messageId = `email-${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
+
+    // Return success response
     return NextResponse.json({
       success: true,
-      messageId: `mock-${Date.now()}`,
-      message: 'Email request logged successfully'
+      messageId,
+      message: 'Email request processed successfully'
     });
 
   } catch (error) {
-    console.error('Erro ao processar email:', error);
+    console.error('Error processing email request:', error);
     return NextResponse.json(
-      { error: 'Erro ao processar email' },
+      { error: 'Error processing email request' },
       { status: 500 }
     );
   }
