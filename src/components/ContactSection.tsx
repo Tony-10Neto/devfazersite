@@ -14,9 +14,15 @@ export default function ContactSection() {
     service: '',
     message: ''
   });
+  const [consent, setConsent] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    
+    if (!consent) {
+      alert('Por favor, aceite nossa Política de Privacidade para continuar.');
+      return;
+    }
     
     try {
       // Send lead notification
@@ -33,6 +39,7 @@ export default function ContactSection() {
 
       alert('Obrigado! Entraremos em contato em breve.');
       setFormData({ name: '', email: '', phone: '', company: '', service: '', message: '' });
+      setConsent(false);
     } catch (error) {
       console.error('Erro ao enviar formulário:', error);
       alert('Erro ao enviar formulário. Tente novamente.');
@@ -228,6 +235,29 @@ export default function ContactSection() {
                   className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors resize-none bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                   placeholder={t('contact.form.message')}
                 />
+              </div>
+
+              <div className="flex items-start space-x-3">
+                <input
+                  type="checkbox"
+                  id="consent-contact"
+                  checked={consent}
+                  onChange={(e) => setConsent(e.target.checked)}
+                  required
+                  className="mt-1 h-4 w-4 text-[#6b21a8] focus:ring-[#6b21a8] border-gray-300 rounded"
+                />
+                <label htmlFor="consent-contact" className="text-sm text-gray-700 dark:text-gray-300">
+                  Concordo com a{' '}
+                  <a 
+                    href="/politicas-privacidade" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-[#6b21a8] hover:underline"
+                  >
+                    Política de Privacidade
+                  </a>
+                  {' '}e autorizo o tratamento dos meus dados pessoais para fins de contato e prestação de serviços.
+                </label>
               </div>
 
               <button

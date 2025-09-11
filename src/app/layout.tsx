@@ -4,6 +4,7 @@ import "./globals.css";
 import { LanguageProvider } from "../contexts/LanguageContext";
 import { ThemeProvider } from "../contexts/ThemeContext";
 import Analytics from "../components/Analytics";
+import CookieConsent from "../components/CookieConsent";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -212,6 +213,7 @@ export default function RootLayout({
           <LanguageProvider>
             {children}
             <Analytics />
+            <CookieConsent />
           </LanguageProvider>
         </ThemeProvider>
       </body>

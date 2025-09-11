@@ -72,10 +72,38 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-700 mt-8 pt-8 text-center">
-          <p className="text-gray-300">
-            {t('footer.copyright')}
-          </p>
+        <div className="border-t border-gray-700 mt-8 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p className="text-gray-300">
+              {t('footer.copyright')}
+            </p>
+            <div className="flex flex-wrap gap-4 text-sm">
+              <a 
+                href="/politicas-privacidade" 
+                className="text-gray-300 hover:text-white transition-colors"
+              >
+                Política de Privacidade
+              </a>
+              <a 
+                href="/termos-uso" 
+                className="text-gray-300 hover:text-white transition-colors"
+              >
+                Termos de Uso
+              </a>
+              <a 
+                href="/termos-servicos" 
+                className="text-gray-300 hover:text-white transition-colors"
+              >
+                Termos e Serviços
+              </a>
+              <a 
+                href="/exclusao-dados" 
+                className="text-gray-300 hover:text-white transition-colors"
+              >
+                Exclusão de Dados
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </footer>

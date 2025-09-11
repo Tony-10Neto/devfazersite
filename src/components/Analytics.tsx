@@ -58,6 +58,14 @@ export default function Analytics() {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
+            
+            // Configuração inicial de consentimento (negado por padrão)
+            gtag('consent', 'default', {
+              analytics_storage: 'denied',
+              ad_storage: 'denied',
+              wait_for_update: 500
+            });
+            
             gtag('config', '${GA_TRACKING_ID}', {
               page_path: window.location.pathname,
               anonymize_ip: true,
