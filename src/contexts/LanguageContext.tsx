@@ -24,6 +24,7 @@ const translations = {
     'nav.about': 'Sobre',
     'nav.contact': 'Contato',
     'nav.contactUs': 'Fale Conosco',
+    'nav.courses': 'Cursos',
 
     // Hero Section
     'hero.title': 'Transforme seus',
@@ -60,9 +61,17 @@ const translations = {
     'services.consulting.title': 'Consultoria Ágil',
     'services.consulting.description': 'Metodologias ágeis para entregas rápidas e resultados mensuráveis.',
 
+    // Courses Section
+    'courses.title': 'Cursos',
+    'courses.subtitle': 'Aprenda com nossos cursos práticos e diretos ao ponto',
+    'courses.cta': 'Ver curso',
+    'courses.odooDevs': 'Odoo ERP para Devs (Completo)',
+    'courses.fastapiMongo': 'FastAPI com MongoDB',
+    'courses.odooStudio': 'Curso de Odoo Studio',
+
     // About Section
     'about.title': 'Nossa História',
-    'about.subtitle': 'A DevFazer nasceu em 2025, fruto da nossa inquietação e da grande demanda de freelances. Decidimos internalizar nossos talentos para atender a diversas empresas e ajudá-las em suas transformações digitais.',
+    'about.subtitle': 'A DevFazer nasceu em 2025, fruto da nossa inquietação e da grande demanda de freelances. Decidimos internalizar nossos talentos para atender a diversas empresas e ajudá-las em suas transformações digitais. Montando uma equipe multidisciplinar para atender variados clientes.',
     'about.name.title': 'O Significado do Nosso Nome',
     'about.name.description': 'O nome "DevFazer" carrega um significado especial - é um trocadilho criativo que combina "Dev" (desenvolvedor) com "Fazer", formando "Deve Fazer". Esta escolha reflete nosso compromisso fundamental: entregar valor real aos nossos clientes.',
     'about.motivation.title': 'Nossa Motivação',
@@ -81,6 +90,11 @@ const translations = {
     'about.stats.satisfaction': 'Satisfação do Cliente',
     'about.stats.projects': 'Projetos Entregues',
     'about.stats.rating': 'Avaliação Média',
+    'about.stats.title': 'Nossos Números',
+    'about.stats.clients': 'Clientes Ativos',
+    'about.stats.clients.note': '1 da Europa',
+    'about.stats.students': 'Alunos na Udemy',
+    'about.stats.courses': 'Cursos Criados',
 
     // Contact Section
     'contact.title': 'Vamos Conversar?',
@@ -123,6 +137,7 @@ const translations = {
     'nav.about': 'About',
     'nav.contact': 'Contact',
     'nav.contactUs': 'Contact Us',
+    'nav.courses': 'Courses',
 
     // Hero Section
     'hero.title': 'Transform your',
@@ -159,9 +174,17 @@ const translations = {
     'services.consulting.title': 'Agile Consulting',
     'services.consulting.description': 'Agile methodologies for fast deliveries and measurable results.',
 
+    // Courses Section
+    'courses.title': 'Courses',
+    'courses.subtitle': 'Learn with our practical, straight-to-the-point courses',
+    'courses.cta': 'View course',
+    'courses.odooDevs': 'Odoo ERP for Devs (Complete)',
+    'courses.fastapiMongo': 'FastAPI with MongoDB',
+    'courses.odooStudio': 'Odoo Studio Course',
+
     // About Section
     'about.title': 'Our Story',
-    'about.subtitle': 'DevFazer was born in 2025, as a result of our restlessness and the high demand for freelancers. We decided to internalize our talents to serve various companies and help them in their digital transformations.',
+    'about.subtitle': 'DevFazer was born in 2025, as a result of our restlessness and the high demand for freelancers. We decided to internalize our talents to serve various companies and help them in their digital transformations. We assembled a multidisciplinary team to serve a diverse range of clients.',
     'about.name.title': 'The Meaning of Our Name',
     'about.name.description': 'The name "DevFazer" carries a special meaning - it\'s a creative pun that combines "Dev" (developer) with "Fazer", forming "Must Do". This choice reflects our fundamental commitment: to deliver real value to our clients.',
     'about.motivation.title': 'Our Motivation',
@@ -180,6 +203,11 @@ const translations = {
     'about.stats.satisfaction': 'Client Satisfaction',
     'about.stats.projects': 'Delivered Projects',
     'about.stats.rating': 'Average Rating',
+    'about.stats.title': 'Our Numbers',
+    'about.stats.clients': 'Active Clients',
+    'about.stats.clients.note': '1 from Europe',
+    'about.stats.students': 'Students on Udemy',
+    'about.stats.courses': 'Courses Created',
 
     // Contact Section
     'contact.title': 'Let\'s Talk?',
@@ -222,6 +250,7 @@ const translations = {
     'nav.about': 'Acerca de',
     'nav.contact': 'Contacto',
     'nav.contactUs': 'Contáctanos',
+    'nav.courses': 'Cursos',
 
     // Hero Section
     'hero.title': 'Transforma tus',
@@ -258,9 +287,17 @@ const translations = {
     'services.consulting.title': 'Consultoría Ágil',
     'services.consulting.description': 'Metodologías ágiles para entregas rápidas y resultados medibles.',
 
+    // Courses Section
+    'courses.title': 'Cursos',
+    'courses.subtitle': 'Aprende con nuestros cursos prácticos y directos al punto',
+    'courses.cta': 'Ver curso',
+    'courses.odooDevs': 'Odoo ERP para Devs (Completo)',
+    'courses.fastapiMongo': 'FastAPI con MongoDB',
+    'courses.odooStudio': 'Curso de Odoo Studio',
+
     // About Section
     'about.title': 'Nuestra Historia',
-    'about.subtitle': 'DevFazer nació en 2025, como resultado de nuestra inquietud y la alta demanda de freelancers. Decidimos internalizar nuestros talentos para servir a diversas empresas y ayudarlas en sus transformaciones digitales.',
+    'about.subtitle': 'DevFazer nació en 2025, como resultado de nuestra inquietud y la alta demanda de freelancers. Decidimos internalizar nuestros talentos para servir a diversas empresas y ayudarlas en sus transformaciones digitales. Formamos un equipo multidisciplinario para atender a una variedad de clientes.',
     'about.name.title': 'El Significado de Nuestro Nombre',
     'about.name.description': 'El nombre "DevFazer" lleva un significado especial - es un juego de palabras creativo que combina "Dev" (desarrollador) con "Fazer", formando "Debe Hacer". Esta elección refleja nuestro compromiso fundamental: entregar valor real a nuestros clientes.',
     'about.motivation.title': 'Nuestra Motivación',
@@ -279,6 +316,11 @@ const translations = {
     'about.stats.satisfaction': 'Satisfacción del Cliente',
     'about.stats.projects': 'Proyectos Entregados',
     'about.stats.rating': 'Calificación Promedio',
+    'about.stats.title': 'Nuestros Números',
+    'about.stats.clients': 'Clientes Activos',
+    'about.stats.clients.note': '1 de Europa',
+    'about.stats.students': 'Estudiantes en Udemy',
+    'about.stats.courses': 'Cursos Creados',
 
     // Contact Section
     'contact.title': '¿Hablemos?',

@@ -10,7 +10,9 @@ export default function HeroSection() {
     name: '',
     email: '',
     company: '',
-    message: ''
+    message: '',
+    phone: '',
+    service: ''
   });
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -30,14 +32,14 @@ export default function HeroSection() {
       });
 
       alert('Obrigado! Entraremos em contato em breve.');
-      setFormData({ name: '', email: '', company: '', message: '' });
+      setFormData({ name: '', email: '', company: '', message: '', phone: '', service: '' });
     } catch (error) {
       console.error('Erro ao enviar formulário:', error);
       alert('Erro ao enviar formulário. Tente novamente.');
     }
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
@@ -47,7 +49,7 @@ export default function HeroSection() {
   return (
     <section 
       id="home" 
-      className="pt-20 pb-16 bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800"
+      className="pt-20 pb-16 min-h-screen flex items-center bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800"
       aria-label="Seção principal"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -95,94 +97,124 @@ export default function HeroSection() {
           </article>
 
           {/* Right Column - Lead Form */}
-          <aside className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700" aria-label="Formulário de contato">
-            <header className="text-center mb-6">
-              <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                {t('hero.form.title')}
-              </h2>
-              <p className="text-gray-600 dark:text-gray-300">
-                {t('hero.form.subtitle')}
-              </p>
-            </header>
+          <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700">
+            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+              {t('contact.form.title')}
+            </h3>
 
-            <form onSubmit={handleSubmit} className="space-y-4" aria-label="Formulário de captação de leads">
-              <div>
-                <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  {t('hero.form.name')} <span aria-label="campo obrigatório">*</span>
-                </label>
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  required
-                  aria-required="true"
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
-                  placeholder={t('hero.form.name')}
-                />
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <div className="grid md:grid-cols-2 gap-4">
+                <div>
+                  <label htmlFor="name" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+                    {t('hero.form.name')} *
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleChange}
+                    required
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                    placeholder={t('hero.form.name')}
+                  />
+                </div>
+                <div>
+                  <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+                    {t('hero.form.email')} *
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleChange}
+                    required
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                    placeholder={t('hero.form.email')}
+                  />
+                </div>
+              </div>
+
+              <div className="grid md:grid-cols-2 gap-4">
+                <div>
+                  <label htmlFor="phone" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+                    {t('contact.form.phone')}
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleChange}
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                    placeholder="+55 11 97630-9769"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="company" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+                    {t('hero.form.company')}
+                  </label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    value={formData.company}
+                    onChange={handleChange}
+                    className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                    placeholder={t('hero.form.company')}
+                  />
+                </div>
               </div>
 
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  {t('hero.form.email')} <span aria-label="campo obrigatório">*</span>
+                <label htmlFor="service" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
+                  {t('contact.form.service')}
                 </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  required
-                  aria-required="true"
-                  className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
-                  placeholder={t('hero.form.email')}
-                />
-              </div>
-
-              <div>
-                <label htmlFor="company" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  {t('hero.form.company')}
-                </label>
-                <input
-                  type="text"
-                  id="company"
-                  name="company"
-                  value={formData.company}
+                <select
+                  id="service"
+                  name="service"
+                  value={formData.service}
                   onChange={handleChange}
                   className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
-                  placeholder={t('hero.form.company')}
-                />
+                >
+                  <option value="">{t('contact.form.service.select')}</option>
+                  <option value="diagnostico">{t('services.diagnosis.title')}</option>
+                  <option value="open-source">{t('services.opensource.title')}</option>
+                  <option value="ia">{t('services.ai.title')}</option>
+                  <option value="desenvolvimento">{t('services.custom.title')}</option>
+                  <option value="suporte">{t('services.support.title')}</option>
+                  <option value="consultoria">{t('services.consulting.title')}</option>
+                </select>
               </div>
 
               <div>
                 <label htmlFor="message" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
-                  {t('hero.form.message')}
+                  {t('contact.form.message')}
                 </label>
                 <textarea
                   id="message"
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
-                  rows={3}
+                  rows={4}
                   className="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#6b21a8] focus:border-transparent transition-colors resize-none bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
-                  placeholder={t('hero.form.message')}
+                  placeholder={t('contact.form.message')}
                 />
               </div>
 
               <button
                 type="submit"
                 className="w-full bg-[#6b21a8] text-white py-4 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-semibold text-lg"
-                aria-label="Enviar formulário"
               >
-                {t('hero.form.submit')}
+                {t('contact.form.submit')}
               </button>
             </form>
 
             <p className="text-xs text-gray-500 dark:text-gray-400 text-center mt-4">
-              {t('hero.form.required')}
+              {t('contact.form.required')}
             </p>
-          </aside>
+          </div>
         </div>
       </div>
     </section>

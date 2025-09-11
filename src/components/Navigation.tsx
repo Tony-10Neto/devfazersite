@@ -13,6 +13,7 @@ export default function Navigation() {
     { name: t('nav.home'), href: '#home' },
     { name: t('nav.services'), href: '#services' },
     { name: t('nav.about'), href: '#about' },
+    { name: t('nav.courses'), href: '#courses' },
     { name: t('nav.contact'), href: '#contact' },
   ];
 
