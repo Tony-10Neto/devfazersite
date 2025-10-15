@@ -97,8 +97,8 @@ const translations = {
     'about.stats.courses': 'Cursos Criados',
 
     // Contact Section
-    'contact.title': 'Vamos Conversar?',
-    'contact.subtitle': 'Estamos prontos para transformar seus processos. Entre em contato e descubra como podemos ajudar sua empresa.',
+    'contact.title': 'Pronto para Começar?',
+    'contact.subtitle': 'Fale conosco hoje mesmo. Nossa equipe está preparada para criar a solução ideal para suas necessidades específicas.',
     'contact.info.title': 'Informações de Contato',
     'contact.info.email': 'E-mail',
     'contact.info.phone': 'Telefone',
@@ -116,13 +116,14 @@ const translations = {
     'contact.form.service': 'Serviço de Interesse',
     'contact.form.service.select': 'Selecione um serviço',
     'contact.form.message': 'Descreva sua necessidade',
-    'contact.form.submit': 'Enviar Solicitação',
-    'contact.form.required': 'Campos obrigatórios. Seus dados estão seguros conosco.',
+    'contact.form.submit': 'Iniciar Conversa',
+    'contact.form.required': 'Seus dados são protegidos. Resposta em até 24h.',
 
     // Footer
     'footer.description': 'Transformamos processos empresariais com soluções tecnológicas inovadoras. Digitalização, IA e desenvolvimento sob medida para sua empresa.',
     'footer.services': 'Serviços',
     'footer.contact': 'Contato',
+    'footer.resources': 'Recursos',
     'footer.copyright': '© 2025 Dev Fazer. Todos os direitos reservados.',
 
     // Language names
@@ -236,6 +237,7 @@ const translations = {
     'footer.description': 'We transform business processes with innovative technological solutions. Digitization, AI and custom development for your company.',
     'footer.services': 'Services',
     'footer.contact': 'Contact',
+    'footer.resources': 'Resources',
     'footer.copyright': '© 2025 Dev Fazer. All rights reserved.',
 
     // Language names
@@ -349,6 +351,7 @@ const translations = {
     'footer.description': 'Transformamos procesos empresariales con soluciones tecnológicas innovadoras. Digitalización, IA y desarrollo a medida para tu empresa.',
     'footer.services': 'Servicios',
     'footer.contact': 'Contacto',
+    'footer.resources': 'Recursos',
     'footer.copyright': '© 2025 Dev Fazer. Todos los derechos reservados.',
 
     // Language names

@@ -1,7 +1,7 @@
 import Navigation from '../components/Navigation';
 import HeroSection from '../components/HeroSection';
 import ServicesSection from '../components/ServicesSection';
-import AboutSection from '../components/AboutSection';
+import NossaHistoria from '../components/NossaHistoria';
 import CoursesSection from '../components/CoursesSection';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
@@ -13,7 +13,7 @@ export default function Home() {
       <main>
         <HeroSection />
         <ServicesSection />
-        <AboutSection />
+        <NossaHistoria />
         <CoursesSection />
         <ContactSection />
       </main>

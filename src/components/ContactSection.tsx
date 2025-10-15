@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { sendLeadNotification, sendWelcomeEmail } from '../lib/site-monitor';
 
@@ -54,7 +54,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white dark:bg-gray-900">
+    <section id="contact" className="py-20 bg-white dark:bg-gray-900 contact-section-bg">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
@@ -68,8 +68,8 @@ export default function ContactSection() {
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Left Column - Contact Info */}
           <div className="space-y-8">
-                          <div className="bg-[#6b21a8] p-8 rounded-2xl text-white">
-              <h3 className="text-2xl font-bold mb-6">{t('contact.info.title')}</h3>
+            <div className="contact-info-card p-8 rounded-2xl bg-[#6b21a8] text-white shadow-md">
+              <h3 className="text-2xl font-bold mb-6 text-white">{t('contact.info.title')}</h3>
               <div className="space-y-4">
                 <div className="flex items-center space-x-3">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -114,12 +114,12 @@ export default function ContactSection() {
             <div className="bg-gray-50 dark:bg-gray-800 p-8 rounded-2xl">
               <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-4">{t('contact.social.title')}</h3>
               <div className="flex space-x-4">
-                <a href="https://www.linkedin.com/company/dev-fazer" target="_blank" rel="noopener noreferrer" className="text-[#6b21a8] hover:text-[#4c1d95] transition-colors">
+                <a href="https://www.linkedin.com/company/dev-fazer" target="_blank" rel="noopener noreferrer" className="contact-social-link transition-colors">
                   <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                   </svg>
                 </a>
-                <a href="https://instagram.com/devfazer" target="_blank" rel="noopener noreferrer" className="text-[#6b21a8] hover:text-[#4c1d95] transition-colors">
+                <a href="https://instagram.com/devfazer" target="_blank" rel="noopener noreferrer" className="contact-social-link transition-colors">
                   <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10z"/>
                     <path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/>
@@ -131,7 +131,7 @@ export default function ContactSection() {
           </div>
 
           {/* Right Column - Contact Form */}
-          <div className="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-xl border border-gray-100 dark:border-gray-700">
+          <div className="bg-white/95 dark:bg-gray-800/95 backdrop-blur-lg p-8 rounded-2xl shadow-xl border border-gray-200/50 dark:border-gray-700/50">
             <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
               {t('contact.form.title')}
             </h3>
@@ -252,7 +252,7 @@ export default function ContactSection() {
                     href="/politicas-privacidade" 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="text-[#6b21a8] hover:underline"
+                    className="contact-social-link hover:underline"
                   >
                     Política de Privacidade
                   </a>
@@ -262,7 +262,7 @@ export default function ContactSection() {
 
               <button
                 type="submit"
-                className="w-full bg-[#6b21a8] text-white py-4 rounded-lg hover:bg-[#4c1d95] transition-colors duration-200 font-semibold text-lg"
+                className="contact-submit-btn w-full py-4 rounded-lg transition-all duration-300 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:scale-[1.02] active:scale-[0.98]"
               >
                 {t('contact.form.submit')}
               </button>
